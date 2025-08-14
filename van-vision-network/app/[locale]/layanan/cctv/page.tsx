@@ -1,0 +1,1 @@
+export default function Page(){return (<main className='max-w-5xl mx-auto px-4 py-12'><h1 className='text-3xl md:text-4xl font-bold'>CCTV Cerdas, Bukti Video Andal</h1><p className='mt-3 text-slate-600'>Resolusi tinggi, penyimpanan efisien, akses aman dari mana saja.</p></main>);}

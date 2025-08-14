@@ -1,0 +1,1 @@
+export default function Page(){ return (<main className='max-w-5xl mx-auto px-4 py-12'><h1 className='text-3xl font-bold'>Karier</h1><p className='mt-3 text-slate-600'>Bergabung dengan tim engineer yang berdampak nyata untuk bisnis.</p></main>); }
